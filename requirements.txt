@@ -56,7 +56,7 @@ mistralai==1.2.6
 multidict==6.1.0
 mypy-extensions==1.0.0
 nest-asyncio==1.6.0
-nltk==3.8.1
+nltk==3.9.4
 numpy==1.26.4
 openai==1.59.3
 opentelemetry-api==1.29.0
